@@ -1,0 +1,10 @@
+{
+  "description": "A personal life dashboard for students and builders to manage tasks, projects, notes, coding progress, goals, and interests in one connected workspace.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
